@@ -1,0 +1,20 @@
+{
+  "name": "nofeeswap-bot",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Mempool monitoring and sandwich attack simulation bot",
+  "main": "index.ts",
+  "scripts": {
+    "start": "ts-node --esm index.ts",
+    "monitor": "ts-node --esm index.ts"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "viem": "^2.23.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.39",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
